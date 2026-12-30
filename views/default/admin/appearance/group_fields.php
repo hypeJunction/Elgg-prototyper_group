@@ -1,6 +1,6 @@
 <?php
 
-$registered_subtypes = (array) elgg_entity_types_with_capability('searchable');
+$registered_subtypes = (array) get_registered_entity_types();
 $group_subtypes = [];
 foreach ($registered_subtypes as $type => $subtypes) {
 	if ($type === 'group') {
